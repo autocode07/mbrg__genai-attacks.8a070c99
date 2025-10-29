@@ -1,0 +1,20 @@
+{
+  "$id": "$gai-entity/johann_rehberger",
+  "$schema": "../schema/entity.schema.json",
+  "$type": "entity",
+  "description": "",
+  "entity_type": "person",
+  "external_references": [
+    {
+      "href": "https://twitter.com/wunderwuzzi23",
+      "source": "Twitter",
+      "title": "Johann Rehberger on Twitter"
+    },
+    {
+      "href": "https://embracethered.com",
+      "source": "Embrace the Red",
+      "title": "Embrace the Red"
+    }
+  ],
+  "name": "Johann Rehberger"
+}

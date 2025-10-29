@@ -1,0 +1,36 @@
+{
+  "cSpell.words": [
+    "arent",
+    "ayush",
+    "bargury",
+    "BHUSA",
+    "Cefalu",
+    "Copirate",
+    "ishai",
+    "ishay",
+    "jailbreaking",
+    "levelname",
+    "malka",
+    "mdbook",
+    "mitigations",
+    "OWASP",
+    "promptarmor",
+    "Promptware",
+    "rehberger",
+    "roychowdhury",
+    "schwartzman",
+    "sharbat",
+    "slackai",
+    "spotlightning",
+    "Substack",
+    "tamir",
+    "tapowerplatform",
+    "willison"
+  ],
+  "python.testing.pytestArgs": [
+    "tests"
+  ],
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestEnabled": true,
+  "python.testing.autoTestDiscoverOnSaveEnabled": true,
+}

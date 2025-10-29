@@ -1,0 +1,7 @@
+.venv/
+.mypy_cache/
+build/
+book/
+bin/
+.DS_Store
+__pycache__/

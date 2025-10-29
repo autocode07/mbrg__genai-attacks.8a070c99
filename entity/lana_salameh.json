@@ -1,0 +1,20 @@
+{
+  "$id": "$gai-entity/lana_salameh",
+  "$schema": "../schema/entity.schema.json",
+  "$type": "entity",
+  "description": "",
+  "entity_type": "person",
+  "external_references": [
+    {
+      "href": "https://twitter.com/@lana__salameh",
+      "source": "Twitter",
+      "title": "Lana Salameh on Twitter"
+    },
+    {
+      "href": "https://labs.zenity.io/authors/ed0835b8-ae63-4d4f-b924-23d801808cac",
+      "source": "Zenity Labs",
+      "title": "Lana Salameh on Zenity Labs"
+    }
+  ],
+  "name": "Lana Salameh"
+}
